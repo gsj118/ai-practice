@@ -12,14 +12,15 @@
 | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
 | [손글씨 인식 프로그램](%EC%86%90%EA%B8%80%EC%94%A8%20%EC%9D%B8%EC%8B%9D%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8/)                                                     | 직접 그린 0~9 한 자리 숫자를 MNIST CNN으로 인식합니다.                           | [로컬 실행 방법](%EC%86%90%EA%B8%80%EC%94%A8%20%EC%9D%B8%EC%8B%9D%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8/README.md#installation) · [실행 화면](%EC%86%90%EA%B8%80%EC%94%A8%20%EC%9D%B8%EC%8B%9D%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8/docs/final_v1_2.png)                           | v1.2        |
 | [개인용 할 일 관리 애플리케이션](%EA%B0%9C%EC%9D%B8%EC%9A%A9%20%ED%95%A0%20%EC%9D%BC%20%EA%B4%80%EB%A6%AC%20%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98/) | Focusday: 한국어 메모 정리, 고정된 오늘 분량, 다음 행동과 되돌리기를 연결합니다. | [자동화 체험](https://gsj118.github.io/focusday/?demo=1) · [내 할 일 시작](https://gsj118.github.io/focusday/) · [실행 방법](%EA%B0%9C%EC%9D%B8%EC%9A%A9%20%ED%95%A0%20%EC%9D%BC%20%EA%B4%80%EB%A6%AC%20%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98/README.md#실행과-검증) | v1.5 최종본 |
-| 추가 프로젝트                                                                                                                                                        | 준비 중                                                                          | 완성 후 같은 위치에 추가합니다.                                                                                                                                                                                                                                                       | —           |
+| [옥상 기타방](rooftop-guitar/) | 기타 연습과 공연을 따라가며 곡을 해금하고, 홈 위젯이나 미니 창에서 이어 듣는 음악 게임입니다. | [Android APK](https://github.com/gsj118/rooftop-guitar/releases/download/v1.1-ending/RooftopGuitar-Android-Ending.apk) · [Windows ZIP](https://github.com/gsj118/rooftop-guitar/releases/download/v1.1-ending/RooftopGuitar-win-x64.zip) · [Mac Apple 칩 ZIP](https://github.com/gsj118/rooftop-guitar/releases/download/v1.1-ending/RooftopGuitar-mac-arm64.zip) · [Mac Intel ZIP](https://github.com/gsj118/rooftop-guitar/releases/download/v1.1-ending/RooftopGuitar-mac-x64.zip) · [전체 엔딩 영상](https://github.com/gsj118/rooftop-guitar/releases/download/v1.1-ending/Starlight-Waltz-full.mp4) | v1.1-ending |
 
-손글씨 인식 프로그램은 Python·PyTorch·Flask로 실행하는 로컬 웹 앱입니다. Focusday는 React·TypeScript 기반 웹 앱으로, 공개 주소에서 설치 없이 사용할 수 있습니다. 두 프로젝트의 실행 환경과 의존성은 각각 독립적입니다.
+손글씨 인식 프로그램은 Python·PyTorch·Flask로 실행하는 로컬 웹 앱입니다. Focusday는 React·TypeScript 기반 웹 앱으로, 공개 주소에서 설치 없이 사용할 수 있습니다. 옥상 기타방은 Android용 Kotlin 앱과 Windows·macOS용 Electron 앱으로 실행합니다. 프로젝트마다 실행 환경과 의존성이 다릅니다.
 
 ## AI 활용
 
 - **손글씨 인식 프로그램:** MNIST로 학습한 CNN을 앱의 숫자 인식 기능에 사용합니다. AI 코딩 도구는 설계, 구현 보조, 코드 검토, 테스트 작성과 오류 수정에 활용했습니다. [상세 설명](%EC%86%90%EA%B8%80%EC%94%A8%20%EC%9D%B8%EC%8B%9D%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8/README.md#ai-assisted-development)
 - **개인용 할 일 관리 애플리케이션:** AI를 요구사항 정리, 설계, 코드·테스트 작성, 검증과 개선 과정에 활용했습니다. 앱 안에 AI 모델이나 생성 API를 탑재한 것은 아닙니다. [AI 활용 기록](%EA%B0%9C%EC%9D%B8%EC%9A%A9%20%ED%95%A0%20%EC%9D%BC%20%EA%B4%80%EB%A6%AC%20%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98/docs/ai-workflow.md)
+- **옥상 기타방.** Codex를 서사·음원·위젯 시안 검토와 코드 구현, 빌드, 테스트에 활용했습니다. [AI 협업과 수정 기록](rooftop-guitar/README.md#ai-협업과-수정-기록)
 
 프로젝트별 성능 수치와 검증 결과는 각 문서에 기재된 당시 환경·범위를 기준으로 읽어 주세요. AI가 구성한 사용 시나리오 검토는 실제 참여자 대상 사용자 평가와 구분합니다.
 
@@ -33,21 +34,27 @@ ai-practice/
 │   ├── model/       # 실행에 필요한 학습된 모델
 │   ├── docs/        # 화면과 개발·검증 기록
 │   └── …           # 소스·테스트·의존성 파일
-└── 개인용 할 일 관리 애플리케이션/
-    ├── README.md
-    ├── src/        # 앱 소스
-    ├── docs/       # 화면과 개발·검증 기록
-    └── …          # 테스트·의존성·빌드 설정
+├── 개인용 할 일 관리 애플리케이션/
+│   ├── README.md
+│   ├── src/        # 앱 소스
+│   ├── docs/       # 화면과 개발·검증 기록
+│   └── …          # 테스트·의존성·빌드 설정
+└── rooftop-guitar/
+    ├── README.md   # 옥상 기타방 실행 방법
+    ├── android/    # Android 앱과 홈 위젯
+    ├── desktop/    # Windows·macOS 앱과 미니 창
+    └── submission/ # 보고서와 검증 자료
 ```
 
 ## 제출 기준과 원본 저장소
 
-2026-11-19 KST에 확인한 각 원본 저장소의 `main` 커밋을 가져왔습니다. 프로젝트 폴더 이름과 README의 제목·탐색 링크·설치 경로는 통합 구조에 맞췄습니다. 기존 개발 이력과 상세 문서의 과거 기록은 보존합니다.
+아래 표의 커밋을 기준으로 프로젝트별 제출본을 가져왔습니다. 옥상 기타방은 2026-12-09 KST에 확인한 엔딩 업데이트입니다. 프로젝트 폴더 이름과 README의 제목·탐색 링크·설치 경로는 통합 구조에 맞췄습니다. 기존 개발 이력과 상세 문서의 과거 기록은 보존합니다.
 
 | 프로젝트                       | 원본 저장소                                                                              | 가져온 커밋                                                                                                          |
 | ------------------------------ | ---------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
 | 손글씨 인식 프로그램           | [handwritten-digit-recognition](https://github.com/gsj118/handwritten-digit-recognition) | [`b5d6736`](https://github.com/gsj118/handwritten-digit-recognition/commit/b5d67361f70f511e8d81de71ca4a89b557363122) |
 | 개인용 할 일 관리 애플리케이션 | [focusday](https://github.com/gsj118/focusday)                                           | [`a754a0a`](https://github.com/gsj118/focusday/commit/a754a0a406bdaa4cf1b9f8c7872a1dfc36151fc6) · 최종 문서 포함     |
+| 옥상 기타방 | [rooftop-guitar](https://github.com/gsj118/rooftop-guitar) | [`c384f97`](https://github.com/gsj118/rooftop-guitar/commit/c384f97b1feb39247190a1005b46e7a462d6f5fb) · v1.1-ending |
 
 개발과 Focusday 공개 배포는 기존 저장소에서 유지합니다. 이 저장소는 제출 시점의 코드 모음이며 자동 동기화하거나 배포하지 않습니다. 제출본을 갱신할 때는 해당 프로젝트 코드와 위 기준 커밋을 함께 갱신합니다.
 
